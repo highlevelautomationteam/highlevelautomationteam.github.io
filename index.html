@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Audit Your Own GoHighLevel Account in One Afternoon</title>
+<meta name="description" content="A read-only GoHighLevel self-audit: A2P and email sending health, workflows, pipeline and contact data, calendars, forms and user access, with a checklist table.">
+<style>
+body{margin:0;padding:0 18px;background:#fff;color:#1f2328;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.7}
+header,main,footer{max-width:720px;margin:0 auto}
+header{padding-top:40px}
+h1{font-size:2rem;line-height:1.25;margin:0 0 8px}
+h2{font-size:1.4rem;line-height:1.3;margin:2.2em 0 .5em}
+h3{font-size:1.1rem;margin:1.6em 0 .4em}
+p,ul,ol{margin:0 0 1em}
+li{margin-bottom:.4em}
+a{color:#0b5cad}
+table{width:100%;border-collapse:collapse;margin:1em 0 1.5em;font-size:.95rem}
+th,td{border:1px solid #c9ced6;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f3f5f8}
+footer{border-top:1px solid #e3e6ea;margin-top:48px;padding:16px 0 40px;font-size:.9rem;color:#57606a}
+</style>
+</head>
+<body>
+<header>
+<h1>How Do You Audit Your Own GoHighLevel Account in One Afternoon?</h1>
+<p>By the HighLevel Automation Team</p>
+</header>
+<main>
+<p>By the HighLevel Automation Team</p>
+<p>You can audit your own GoHighLevel account in one afternoon by checking five areas in order: sending health (A2P 10DLC, email domain authentication and DND), workflows, pipeline and contact data, calendars and forms, and finally who has access. Work read-only and list every finding before you change anything. If you only have an hour, spend it on the first two.</p>
+<h2>What should you check first?</h2>
+<p>Sending health, because a well-built workflow does nothing if its texts and emails never arrive.</p>
+<p>Open Settings &gt; Phone System &gt; Trust Center and read the A2P 10DLC brand and campaign status. Pending or rejected explains a lot of "texts are not going out" complaints on its own (a legal name, EIN or address that does not match official records is a common cause).</p>
+<p>Then open Settings &gt; Email Services. You want your own sending domain listed and verified, with SPF, DKIM and DMARC passing, because sending from the shared default domain is the usual reason email lands in spam.</p>
+<p>Last, text STOP from a test phone to your main number and check that the contact is set to Do Not Disturb. If it isn't, your workflows will keep texting people who asked you to stop.</p>
+<h2>Are your workflows actually running?</h2>
+<p>Often not, because a workflow can sit in Draft or fail quietly without telling anyone.</p>
+<p>In the Workflows list under Automation, compare status with past enrollments. A Draft workflow with hundreds of past enrollments is a sequence the team believes is live. Then write down the trigger of every published workflow, since two published workflows on the same trigger with no filter and no exit is the most common reason a lead gets texted twice.</p>
+<p>Open each follow-up workflow's Settings tab and check Stop on Response. Per <a href="https://help.gohighlevel.com/support/solutions/articles/48001239875-workflow-settings-overview">HighLevel's workflow settings guide</a>, when it is enabled the workflow ends for a contact who replies to a message from that workflow, and when it is off the contact stays in until the end. Off on a nurture sequence means texts keep going after the lead replies.</p>
+<p>Then read the Execution Logs for your speed-to-lead and reminder workflows. A failed action is highlighted in its Status field or View Details link, and HighLevel keeps Execution Logs and Enrollment History for 60 days, per its <a href="https://help.gohighlevel.com/support/solutions/articles/155000003992-workflows-improved-execution-logs-enrollment-history">Execution Logs article</a>.</p>
+<h2>Is your pipeline and contact data clean?</h2>
+<p>Your pipeline should show where every deal stands, and each person should be one contact.</p>
+<p>On the Opportunities board, if almost everything sits in the first stage, the stages do not match real decisions or nobody owns moving the cards.</p>
+<p>For duplicates, filter contacts by phone and then by email. Then find the Allow Duplicate Contact setting in your business profile settings: when it is off, a form or Zapier submission with a matching email or phone updates the existing contact instead of creating a new one.</p>
+<p>In custom fields and tags, look for three tags that mean one thing and fields nobody fills. Check that a lead source field is filled on recent contacts, or nobody can say which source booked the most appointments last month.</p>
+<h2>Do your calendars and forms work end to end?</h2>
+<p>Book a test appointment and submit a test form yourself with a test contact.</p>
+<p>Compare calendar availability, buffers and time zone with your real hours, and check each user's Google or Outlook connection for a warning. Every booking type needs a reminder workflow and a no-show path. For forms, check which contact field each form field writes to, whether consent language appears on forms that start texting, and which workflow each form triggers.</p>
+<h2>Who has access to the account?</h2>
+<p>Open Settings &gt; Users and remove anyone who has left, past vendors included, then check who holds admin rights. If several people share the owner's login, give each one their own user so you can tell who changed what.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Where in HighLevel</th>
+<th>What "bad" looks like</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A2P 10DLC</td>
+<td>Settings &gt; Phone System &gt; Trust Center</td>
+<td>Brand or campaign pending or rejected</td>
+</tr>
+<tr>
+<td>Sending domain</td>
+<td>Settings &gt; Email Services</td>
+<td>No dedicated domain, or not verified</td>
+</tr>
+<tr>
+<td>DND on STOP</td>
+<td>A test text from your phone</td>
+<td>Contact still texted after STOP</td>
+</tr>
+<tr>
+<td>Draft workflows</td>
+<td>Workflows list</td>
+<td>Draft with past enrollments</td>
+</tr>
+<tr>
+<td>Stop on Response</td>
+<td>Workflow &gt; Settings tab</td>
+<td>Off on nurture sequences</td>
+</tr>
+<tr>
+<td>Workflow errors</td>
+<td>Workflow &gt; Execution Logs</td>
+<td>Failed actions on recent runs</td>
+</tr>
+<tr>
+<td>Duplicates</td>
+<td>Contacts, by phone and email</td>
+<td>One person on two records</td>
+</tr>
+<tr>
+<td>Users</td>
+<td>Settings &gt; Users</td>
+<td>Former staff listed, shared owner login</td>
+</tr>
+</tbody>
+</table>
+<h2>What should you fix first?</h2>
+<p>Fix in the order you checked. A rejected A2P campaign affects every text you send, while a messy tag only affects a report. Fix one item, test it with a test contact, then move on, and avoid rebuilding anything on the afternoon you audit it (rushed changes are hard to trace later).</p>
+<h2>When is it worth paying for an audit?</h2>
+<p>When your list has more than a handful of failures, when nobody can explain what each workflow does, or when the account came from a snapshot and was never adapted to how you sell. By then the real question is whether to rebuild, which is easier with someone who reads these screens daily. The audit from <a href="https://highlevelautomationteam.com/gohighlevel-audit/">HighLevel Automation Team</a> runs these checks read-only on a free 30-minute call and ranks the findings by impact, and you keep the list whether or not you hire us.</p>
+<h2>FAQ</h2>
+<h3>Can I audit a GoHighLevel account without changing anything?</h3>
+<p>Yes. Everything here is read-only except the test booking, test form and STOP text, which touch only your own test contact.</p>
+<h3>How long does a self-audit take?</h3>
+<p>One afternoon for a single sub-account, if you leave the fixing for later. An agency with many sub-accounts needs longer, because sending health and users must be checked in each one.</p>
+<h3>What if the Execution Logs show nothing for an old problem?</h3>
+<p>The logs only go back 60 days. Recreate the problem with a test contact and watch the new run step by step.</p>
+</main>
+<footer>
+<p>Published by <a href="https://github.com/highlevelautomationteam">HighLevel Automation Team on GitHub</a>, a GoHighLevel-only build team.</p>
+</footer>
+</body>
+</html>
