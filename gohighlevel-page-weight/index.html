@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How heavy can a GoHighLevel page get before the mobile score drops?</title>
+<meta name="description" content="Median mobile PageSpeed scores for 212 live GoHighLevel pages by page weight: 91 under 1 MB, 81 at 1 to 2 MB, 78 at 2 to 4 MB and 70 over 4 MB, with what to trim first.">
+<style>
+
+body{margin:0;padding:0 18px;background:#fff;color:#1f2328;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.7}
+
+header,main,footer{max-width:720px;margin:0 auto}
+
+header{padding-top:40px}
+
+h1{font-size:2rem;line-height:1.25;margin:0 0 8px}
+
+h2{font-size:1.4rem;line-height:1.3;margin:2.2em 0 .5em}
+
+h3{font-size:1.1rem;margin:1.6em 0 .4em}
+
+p,ul,ol{margin:0 0 1em}
+
+li{margin-bottom:.4em}
+
+a{color:#0b5cad}
+
+table{width:100%;border-collapse:collapse;margin:1em 0 1.5em;font-size:.95rem}
+
+th,td{border:1px solid #c9ced6;padding:8px 10px;text-align:left;vertical-align:top}
+
+th{background:#f3f5f8}
+
+footer{border-top:1px solid #e3e6ea;margin-top:48px;padding:16px 0 40px;font-size:.9rem;color:#57606a}
+
+</style>
+</head>
+<body>
+<header>
+<h1>How heavy can a GoHighLevel page get before the mobile score drops?</h1>
+<p>By the HighLevel Automation Team</p>
+</header>
+<main>
+<p>The score starts to slide once a page passes 1 MB. On January 2, 2027 we tested 212 live GoHighLevel pages in Google PageSpeed Insights, and pages under 1 MB had a median mobile score of 91, pages of 1 to 2 MB had 81, pages of 2 to 4 MB had 78 and pages over 4 MB had 70.</p>
+<h2>How heavy is a typical GoHighLevel page?</h2>
+<p>About 1.66 MB on mobile, delivered in 83 requests, at the median. The desktop versions of the same pages were heavier at the median (2.40 MB over 86 requests), yet desktop scores held up far better because the desktop test doesn't simulate a slow phone connection.</p>
+<p>Google sets no official line for page weight or request count. The score reacts to weight indirectly, since more bytes on the first screen means the main content takes longer to appear on a throttled mobile test.</p>
+<h2>Where is the line where scores fall off?</h2>
+<p>The biggest single step is between the first two groups. Going from under 1 MB to the 1 to 2 MB group cost 10 points at the median, and scores kept slipping with each heavier group after that.</p>
+<table>
+<tr><th>Page weight</th><th>Pages in the group</th><th>Median mobile score</th></tr>
+<tr><td>Under 1 MB</td><td>66</td><td>91</td></tr>
+<tr><td>1 to 2 MB</td><td>47</td><td>81</td></tr>
+<tr><td>2 to 4 MB</td><td>49</td><td>78</td></tr>
+<tr><td>Over 4 MB</td><td>50</td><td>70</td></tr>
+</table>
+<p>Read the table as a slope. A page doesn't fail at a fixed size; each extra file adds a little more to download on a slow connection, and 50 of the pages we tested were already past 4 MB.</p>
+<h2>Where does the weight on a GoHighLevel page come from?</h2>
+<p>Part of it is fixed and the rest is what gets placed on the page. The median page loaded 624 KB of JavaScript, most of it HighLevel's own and out of reach from the builder, while photos, section backgrounds, fonts, video and tags make up the part you choose.</p>
+<p>That second part is where you have room to work. Fonts alone came to a median of about 138 KB per page, and images are where the biggest savings showed up.</p>
+<h2>How much could better-sized images save?</h2>
+<p>At the median, about 89 KB per page on mobile. The spread is wide, though, and 48 of the 212 pages could have saved 500 KB or more just by sending images closer to the size they are shown at.</p>
+<p>HighLevel's image service already converts most images to WebP, which helps, but not with a 4,000-pixel photo sitting in a 400-pixel box: the phone still downloads a file made for a poster and scales it down. Resize photos before upload to roughly twice their display width, which keeps them sharp on high-density phone screens.</p>
+<h2>Are section backgrounds the problem?</h2>
+<p>On many pages they are the heaviest thing on screen. On 98 of the 212 pages (46%), the largest element on the first screen was a section background image, and those pages needed a median 3.9 seconds to show it on the mobile test.</p>
+<p>Their median score was 80, a little better than pages led by an image element, but 3.9 seconds is well past the 2.5 seconds Google treats as good. Compress the background, crop a smaller version for phones, or use a solid color on the first section; HighLevel's guidance for images above the fold is under 200 KB.</p>
+<h2>Does a background video count toward page weight?</h2>
+<p>Yes. A video playing behind the first screen is a file the phone has to start pulling right away, and no image setting shrinks it.</p>
+<p>Pages with any video had a median mobile score of 79, against 83 for pages with none. If the video is only there for the look, put a still frame on the first screen and move the clip lower.</p>
+<h2>What should I cut first to get a page under 1 MB?</h2>
+<p>Start at the top of the page and work down, testing after each change.</p>
+<ol>
+<li>Run the published page through PageSpeed Insights on mobile and note the total page weight and the element named as Largest Contentful Paint.</li>
+<li>Recompress and crop the first-screen photo or section background, aiming under 200 KB.</li>
+<li>Replace any background video on the first screen with a still image.</li>
+<li>Swap oversized uploads elsewhere on the page for files close to their display width.</li>
+<li>Cut fonts to one family with two weights.</li>
+<li>Delete tags and embeds you no longer use, then move calendars and maps below the first screen.</li>
+<li>Retest three times and keep the middle result, since scores move by a few points between runs.</li>
+</ol>
+<p>The weight data for every page, the charts and a downloadable CSV (one row per page and device) are on our full study at <a href="https://highlevelautomationteam.com/gohighlevel-website-speed/">highlevelautomationteam.com/gohighlevel-website-speed/</a>, with the method and its limits spelled out.</p>
+<h3>Does page weight matter as much on desktop?</h3>
+<p>Much less. The median desktop page weighed 2.40 MB and still scored 94, because the desktop test runs on a faster connection without a slowed processor.</p>
+<h3>Is 83 requests too many?</h3>
+<p>There is no official limit, and 83 is simply the median we measured. Requests that load on the first screen matter more than the total count.</p>
+<h3>Will a lighter page rank higher in Google?</h3>
+<p>Not directly from the lab score. Google uses real visitors' Core Web Vitals, so the main payoff of a lighter page is a faster first screen for people on phones.</p>
+</main>
+<footer>
+<p>Published by <a href="https://github.com/highlevelautomationteam">HighLevel Automation Team on GitHub</a>, a GoHighLevel-only build team.</p>
+</footer>
+</body>
+</html>
